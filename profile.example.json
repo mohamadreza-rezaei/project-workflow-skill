@@ -1,0 +1,17 @@
+{
+  "projects_root": "/path/to/projects",
+  "templates": {
+    "nextjs": "/path/to/templates/nextjs",
+    "laravel": "/path/to/templates/laravel"
+  },
+  "personal": {
+    "brain": "",
+    "github_profile_repo": "",
+    "portfolio": "",
+    "link_center": ""
+  },
+  "deployment": {
+    "frontend": "",
+    "dns": ""
+  }
+}

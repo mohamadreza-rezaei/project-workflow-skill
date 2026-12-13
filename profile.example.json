@@ -2,7 +2,8 @@
   "projects_root": "/path/to/projects",
   "templates": {
     "nextjs": "/path/to/templates/nextjs",
-    "laravel": "/path/to/templates/laravel"
+    "laravel": "/path/to/templates/laravel",
+    "fastapi": ""
   },
   "personal": {
     "brain": "",
@@ -12,6 +13,9 @@
   },
   "deployment": {
     "frontend": "",
-    "dns": ""
+    "dns": "",
+    "backend": "",
+    "mobile": "",
+    "infrastructure": ""
   }
 }

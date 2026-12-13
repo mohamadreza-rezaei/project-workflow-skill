@@ -2,7 +2,11 @@
 
 ## Plan and resume
 
-Use a short plan for a bounded change. For a new project or multi-stage task, use [Planning with Files](https://github.com/OthmanAdi/planning-with-files) for the active plan, findings, and progress. Prefer an installed copy. If unavailable, keep the same information in the project's existing task records.
+Read the task and inspect the target before asking questions. Capture the user's goal, current and desired behavior, constraints, affected surfaces, and observable acceptance outcomes. Ask only about unanswered decisions that can change the work or its acceptance.
+
+For a small, clear change, proceed once the outcome is understood. For a new project or a multistage, cross-system, or high-risk change, present a plan even outside Plan Mode. Include scope, criteria, milestones, material side effects, and rollback when relevant. Obtain approval before the first write. Treat explicit authorization to implement the same plan as approval. If scope, a public contract, or material risk changes, explain the impact and get agreement before implementing that part.
+
+For a new project or multi-stage task, use [Planning with Files](https://github.com/OthmanAdi/planning-with-files) for the active plan, findings, and progress. Prefer an installed copy. If unavailable, keep the same information in the project's existing task records.
 
 Before implementation, capture the outcome, milestones, acceptance criteria, demo flows, v1 support boundaries, and out-of-scope work. Record why each deferred item was postponed and what would trigger reconsideration. Use [English task records](task-records.md) for the durable spec and plan.
 

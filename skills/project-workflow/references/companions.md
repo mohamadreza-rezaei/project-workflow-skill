@@ -2,7 +2,7 @@
 
 Prefer installed copies. Use the linked source to locate a missing skill and load its relevant instructions. Report an unavailable skill honestly and carry out the corresponding review with available guidance. Keep facts, terminology, and accessibility requirements intact when editing copy.
 
-For product or marketing copy, apply Persian Writing first when the copy is Persian. Then review for stock phrases with Stop Slop, using No AI Slop when Stop Slop is unavailable. Finish with Humanizer and recheck Persian orthography when applicable.
+Route website copy, UI strings, articles, and other user-facing content by target language, including drafts, edits, and translations. Apply Persian Writing to Persian content and recheck Persian orthography after edits. Offer Humanizer as an optional editorial pass for English copy and honor an existing preference. For product or marketing copy, use Stop Slop to review stock phrases, with No AI Slop as a fallback. Preserve meaning, facts, terminology, placeholders, and accessibility text. Record any fallback in the task note when a writing skill is unavailable.
 
 - [Persian Writing](https://github.com/ali2000hos/persian-writing)
 - [Stop Slop](https://github.com/hardikpandya/stop-slop) and [No AI Slop](https://github.com/petergyang/no-ai-slop)

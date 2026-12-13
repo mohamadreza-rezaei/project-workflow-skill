@@ -1,6 +1,6 @@
 # Project Workflow
 
-An agent skill for starting software projects, running repository checks, and handing off development tasks.
+An agent skill for starting projects and delivering changes across frontend, backend, infrastructure, native mobile, and mixed repositories. It guides tool selection, planning, platform-specific verification, and handoff.
 
 ```sh
 npx skills add mohamadreza-rezaei/project-workflow-skill --skill project-workflow --global

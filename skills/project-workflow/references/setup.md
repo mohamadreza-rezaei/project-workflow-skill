@@ -4,9 +4,9 @@
 
 Read `~/.config/project-workflow/profile.json` if present. Its keys are `projects_root`, `templates.nextjs`, `templates.laravel`, `personal.brain`, `personal.github_profile_repo`, `personal.portfolio`, `personal.link_center`, `deployment.frontend`, and `deployment.dns`. Use personal sources only when relevant to the task. Ask for the projects root if it cannot be resolved from the profile or user request.
 
-Create a standalone repo under the projects root as `business-technology`, for example `looply-laravel`. For a multi-project product, create a product directory containing `api`, `mainweb`, and `infra` as applicable. Preserve each component's intended Git boundary. Confirm the destination is available before scaffolding.
+Follow the repository's existing layout. For a new standalone repo, use `business-technology` under the projects root, for example `looply-laravel`. In a new multi-project product, directories such as `api`, `mainweb`, `infra`, and `mobile` are examples for the components in scope. Preserve each component's intended Git boundary. Confirm the destination is available before scaffolding.
 
-Use the configured Nitro template for new Next.js and Laravel work. If it is unavailable, ask the user to select a replacement. Start from tracked source and inspect it before copying or sharing it. Exclude template Git metadata, assignment-specific deployment configuration, environment secrets, installed dependencies, caches, and generated outputs. Check copied hooks and CI before activating them.
+Use approved templates and the stack's native build and test tools. The configured Nitro templates are options for new Next.js and Laravel projects. If a requested template is unavailable, ask the user to select a replacement. Start from tracked source and inspect it before copying or sharing it. Exclude template Git metadata, assignment-specific deployment configuration, environment secrets, installed dependencies, caches, and generated outputs. Check copied hooks and CI before activating them. For native mobile, identify the target platforms and available device or emulator. For infrastructure, identify the target environment and its validation command.
 
 ## Project decisions
 
